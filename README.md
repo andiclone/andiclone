@@ -11,4 +11,6 @@
 - **Research:** Co-author of *[Cryptographic Challenges: Masking Sensitive Data in Cyber Crimes through ASCII Art](https://doi.org/10.48550/arXiv.2509.00059)* (arXiv, 2025)
 - **Certifications:** Open Certified Technical Specialist — Expert (Application Development) | Developer Profession Level 3 Expert
 
+Most of my production enterprise work lives in private corporate repositories; the pinned repos below highlight my public architecture blueprints and TypeScript starters
+
 [LinkedIn](https://www.linkedin.com/in/andres-alejandre) · [Email](mailto:andresalejandre94@gmail.com)
